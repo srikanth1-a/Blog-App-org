@@ -1,0 +1,20 @@
+<div>
+    <form [formGroup]="details" (ngSubmit)="myDetails()" style="display: flex; flex-direction: column; align-items: center; justify-content: center;" >
+        <h2>Login Form</h2>
+        <br>
+        <mat-form-field appearance="outline" style="width: 400px;">
+            <mat-label>Email</mat-label>
+            <input matInput type="text" formControlName="Email"/>
+
+        </mat-form-field>
+        <br>
+
+        <mat-form-field appearance="outline" style="width: 400px;">
+            <mat-label>Password</mat-label>
+            <input matInput type="text" formControlName="Password"/>
+
+        </mat-form-field>
+        <br>
+        <button mat-raised-button type="submit" color="primary" [disabled]="details.invalid">Submit</button>
+    </form>
+</div> 
